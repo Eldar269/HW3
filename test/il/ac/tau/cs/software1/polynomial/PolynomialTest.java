@@ -63,6 +63,7 @@ class PolynomialTest {
         assertEquals(2.0, p.getCoefficient(1), EPSILON);
     }
 
+    
     // ------------------------------------------------------------ Question 2
 
     @Test

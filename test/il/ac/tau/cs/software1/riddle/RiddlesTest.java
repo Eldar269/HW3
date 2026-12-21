@@ -85,4 +85,7 @@ class RiddlesTest {
     void q10_riddleD() throws Throwable {
         assertEquals(List.of("210"), linesPrintedBy("d.A"));
     }
+
+
+    
 }
